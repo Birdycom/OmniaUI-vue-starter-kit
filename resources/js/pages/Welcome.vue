@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { Head, Link, usePage } from '@inertiajs/vue3';
 import AppLogo from '@/components/AppLogo.vue';
-import Icon from '@/components/Icon.vue';
 import { dashboard, login } from '@/routes';
 /* @chisel-registration */
 import { register } from '@/routes';
@@ -12,32 +11,26 @@ const year = new Date().getFullYear();
 
 const features = [
     {
-        icon: 'mdi:account-lock-outline',
         title: 'Authentication',
         text: 'Log in, register, forgot and reset password, e-mail verification.',
     },
     {
-        icon: 'mdi:shield-check-outline',
         title: 'Two-factor',
         text: 'Authenticator apps with QR code setup and recovery codes.',
     },
     {
-        icon: 'mdi:fingerprint',
         title: 'Passkeys',
         text: 'Sign in with Face ID, Touch ID or a security key.',
     },
     {
-        icon: 'mdi:cog-outline',
         title: 'Settings',
         text: 'Profile, password, appearance and account deletion.',
     },
     {
-        icon: 'mdi:theme-light-dark',
         title: 'Light and dark',
         text: 'Follows the system, or the choice saved in the settings.',
     },
     {
-        icon: 'material-symbols:interests-outline',
         title: 'Webicons',
         text: 'MDI, Material Symbols, flags, spinners and more: only the icons you use are bundled.',
     },
@@ -147,10 +140,7 @@ $ cd my-app && composer run dev
                         <p class="oc-eyebrow">
                             Laravel · Inertia · Vue · OmniaUI
                         </p>
-                        <h1 class="oc-display">
-                            Your app starts
-                            <span class="oc-text-gradient">here</span>.
-                        </h1>
+                        <h1 class="oc-display">Your app starts here.</h1>
                         <p class="oc-lead">
                             Sign-in, two-factor, passkeys and settings are
                             ready. Every screen is built with OmniaCSS utilities
@@ -175,25 +165,9 @@ $ cd my-app && composer run dev
                         </div>
                     </div>
                     <div class="app-welcome-code">
-                        <span
-                            class="oc-icon-tile oc-icon-tile--float oc-accent--green"
-                            aria-hidden="true"
-                            ><Icon icon="mdi:shield-check-outline"
-                        /></span>
-                        <span
-                            class="oc-icon-tile oc-icon-tile--float oc-accent--violet"
-                            aria-hidden="true"
-                            ><Icon icon="mdi:fingerprint"
-                        /></span>
-                        <span
-                            class="oc-icon-tile oc-icon-tile--float oc-accent--orange"
-                            aria-hidden="true"
-                            ><Icon icon="mdi:palette-outline"
-                        /></span>
                         <div class="oc-code-window">
                             <div class="oc-code-window__bar">
-                                <i></i><i></i><i></i
-                                ><span class="oc-code-window__title"
+                                <span class="oc-code-window__title"
                                     >terminal</span
                                 >
                             </div>
@@ -230,9 +204,6 @@ $ cd my-app && composer run dev
                         :key="item.title"
                         class="oc-block-feature-card"
                     >
-                        <div class="oc-block-feature-icon">
-                            <Icon :icon="item.icon" />
-                        </div>
                         <h3>{{ item.title }}</h3>
                         <p>{{ item.text }}</p>
                     </div>
@@ -243,8 +214,7 @@ $ cd my-app && composer run dev
                 <div class="oc-container">
                     <p class="oc-eyebrow">Make it yours</p>
                     <h2 class="oc-display oc-display--md">
-                        From install to
-                        <span class="oc-text-gradient">launch</span>.
+                        From install to launch.
                     </h2>
                     <ol class="oc-steps">
                         <li v-for="step in steps" :key="step.title">
