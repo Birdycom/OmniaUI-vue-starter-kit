@@ -101,7 +101,10 @@ onMounted(async () => {
                         ref="recoveryCodeSectionRef"
                         class="gap-0.2 rounded-lg app-surface-muted p-1 app-mono font-0.8 grid"
                     >
-                        <div v-if="!recoveryCodesList.length" class="space-y-0.5">
+                        <div
+                            v-if="!recoveryCodesList.length"
+                            class="space-y-0.5"
+                        >
                             <div
                                 v-for="n in 8"
                                 :key="n"
