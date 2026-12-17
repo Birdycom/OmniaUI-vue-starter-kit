@@ -24,15 +24,15 @@ defineProps<{
                 :href="home()"
                 class="align-items-center font-1.1 font-medium relative z-20 flex"
             >
-                <AppLogoIcon class="mr-0.5 size-8 text-white fill-current" />
+                <AppLogoIcon class="mr-0.5 size-2 text-white fill-current" />
                 {{ name }}
             </Link>
         </div>
         <div class="lg:p-2">
             <div
-                class="m-inline-auto space-y-6 flex w-full flex-col justify-center"
+                class="m-inline-auto space-y-1.5 flex w-full flex-col justify-center"
             >
-                <div class="space-y-2 flex flex-col text-center">
+                <div class="space-y-0.5 flex flex-col text-center">
                     <h1
                         class="font-1.2 font-medium letterspacing-1"
                         v-if="title"

@@ -96,7 +96,7 @@ const password = ref(props.demo?.password ?? '');
             </div>
 
             <div class="align-items-center flex justify-between">
-                <Label for="remember" class="align-items-center space-x-3 flex">
+                <Label for="remember" class="align-items-center space-x-0.7 flex">
                     <Checkbox id="remember" name="remember" :tabindex="3" />
                     <span>Remember me</span>
                 </Label>

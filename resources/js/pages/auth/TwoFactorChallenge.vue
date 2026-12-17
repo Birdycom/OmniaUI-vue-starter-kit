@@ -50,18 +50,18 @@ const toggleRecoveryMode = (clearErrors: () => void): void => {
 <template>
     <Head title="Two-factor authentication" />
 
-    <div class="space-y-6">
+    <div class="space-y-1.5">
         <template v-if="!showRecoveryInput">
             <Form
                 v-bind="store.form()"
-                class="space-y-4"
+                class="space-y-1"
                 reset-on-error
                 @error="code = ''"
                 #default="{ errors, processing, clearErrors }"
             >
                 <input type="hidden" name="code" :value="code" />
                 <div
-                    class="align-items-center space-y-3 flex flex-col justify-center text-center"
+                    class="align-items-center space-y-0.7 flex flex-col justify-center text-center"
                 >
                     <div class="align-items-center flex w-full justify-center">
                         <InputOTP
@@ -101,7 +101,7 @@ const toggleRecoveryMode = (clearErrors: () => void): void => {
         <template v-else>
             <Form
                 v-bind="store.form()"
-                class="space-y-4"
+                class="space-y-1"
                 reset-on-error
                 #default="{ errors, processing, clearErrors }"
             >

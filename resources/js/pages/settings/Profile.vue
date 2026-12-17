@@ -36,7 +36,7 @@ const user = computed(() => page.props.auth.user);
 
     <h1 class="sr-only">Profile settings</h1>
 
-    <div class="space-y-6 flex flex-col">
+    <div class="space-y-1.5 flex flex-col">
         <Heading
             variant="small"
             title="Profile"
@@ -45,7 +45,7 @@ const user = computed(() => page.props.auth.user);
 
         <Form
             v-bind="ProfileController.update.form()"
-            class="space-y-6"
+            class="space-y-1.5"
             v-slot="{ errors, processing }"
         >
             <div class="gap-0.5 grid">

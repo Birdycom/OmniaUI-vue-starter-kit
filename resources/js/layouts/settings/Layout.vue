@@ -36,10 +36,10 @@ const { isCurrentOrParentUrl } = useCurrentUrl();
             description="Manage your profile and account settings"
         />
 
-        <div class="lg:flex-row lg:space-x-12 flex flex-col">
+        <div class="lg:flex-row lg:space-x-3 flex flex-col">
             <aside class="max-w-xl lg:w-12 w-full">
                 <nav
-                    class="space-y-1 space-x-0 flex flex-col"
+                    class="space-y-0.2 space-x-0 flex flex-col"
                     aria-label="Settings"
                 >
                     <Button
@@ -72,7 +72,7 @@ const { isCurrentOrParentUrl } = useCurrentUrl();
             <Separator class="m-block-1.5 lg:hidden" />
 
             <div class="md:max-w-2xl flex-1">
-                <section class="max-w-xl space-y-12">
+                <section class="max-w-xl space-y-3">
                     <slot />
                 </section>
             </div>

@@ -28,7 +28,7 @@ onUnmounted(() => clearTwoFactorAuthData());
 </script>
 
 <template>
-    <div v-if="canManageTwoFactor" class="space-y-6">
+    <div v-if="canManageTwoFactor" class="space-y-1.5">
         <Heading
             variant="small"
             title="Two-factor authentication"
@@ -37,7 +37,7 @@ onUnmounted(() => clearTwoFactorAuthData());
 
         <div
             v-if="!twoFactorEnabled"
-            class="align-items-flex-start justify-flex-start space-y-4 flex flex-col"
+            class="align-items-flex-start justify-flex-start space-y-1 flex flex-col"
         >
             <p class="font-0.8 app-fg-muted">
                 When you enable two-factor authentication, you will be prompted
@@ -67,7 +67,7 @@ onUnmounted(() => clearTwoFactorAuthData());
 
         <div
             v-else
-            class="align-items-flex-start justify-flex-start space-y-4 flex flex-col"
+            class="align-items-flex-start justify-flex-start space-y-1 flex flex-col"
         >
             <p class="font-0.8 app-fg-muted">
                 You will be prompted for a secure, random pin during login,

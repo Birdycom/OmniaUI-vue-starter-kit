@@ -31,7 +31,7 @@ defineProps<{
         {{ status }}
     </div>
 
-    <div class="space-y-6">
+    <div class="space-y-1.5">
         <Form v-bind="email.form()" v-slot="{ errors, processing }">
             <div class="gap-0.5 grid">
                 <Label for="email">Email address</Label>
@@ -58,7 +58,7 @@ defineProps<{
             </div>
         </Form>
 
-        <div class="space-x-1 font-0.8 app-fg-muted text-center">
+        <div class="space-x-0.2 font-0.8 app-fg-muted text-center">
             <span>Or, return to</span>
             <TextLink :href="login()">log in</TextLink>
         </div>

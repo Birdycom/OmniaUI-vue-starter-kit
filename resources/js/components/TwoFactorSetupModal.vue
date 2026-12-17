@@ -139,7 +139,7 @@ watch(
                         </div>
                         <Icon
                             icon="mdi:qrcode-scan"
-                            class="size-6 relative z-20"
+                            class="size-1.5 relative z-20"
                         />
                     </div>
                 </div>
@@ -150,7 +150,7 @@ watch(
             </DialogHeader>
 
             <div
-                class="align-items-center space-y-5 relative flex w-auto flex-col justify-center"
+                class="align-items-center space-y-1.2 relative flex w-auto flex-col justify-center"
             >
                 <template v-if="!showVerificationStep">
                     <AlertError v-if="errors?.length" :errors="errors" />
@@ -165,7 +165,7 @@ watch(
                                     v-if="!qrCodeSvg"
                                     class="inset-0 aspect-1 animate-pulse align-items-center absolute z-10 flex h-auto w-full justify-center"
                                 >
-                                    <Spinner class="size-6" />
+                                    <Spinner class="size-1.5" />
                                 </div>
                                 <div
                                     v-else
@@ -185,7 +185,7 @@ watch(
                             </div>
                         </div>
 
-                        <div class="align-items-center space-x-5 flex w-full">
+                        <div class="align-items-center space-x-1.2 flex w-full">
                             <Button class="w-full" @click="handleModalNextStep">
                                 {{ modalConfig.buttonText }}
                             </Button>
@@ -201,7 +201,7 @@ watch(
                         </div>
 
                         <div
-                            class="align-items-center space-x-2 flex w-full justify-center"
+                            class="align-items-center space-x-0.5 flex w-full justify-center"
                         >
                             <div
                                 class="align-items-stretch round-6 flex w-full overflow-hidden border"
@@ -252,10 +252,10 @@ watch(
                         <input type="hidden" name="code" :value="code" />
                         <div
                             ref="pinInputContainerRef"
-                            class="space-y-3 relative w-full"
+                            class="space-y-0.7 relative w-full"
                         >
                             <div
-                                class="align-items-center space-y-3 p-block-0.5 flex w-full flex-col justify-center"
+                                class="align-items-center space-y-0.7 p-block-0.5 flex w-full flex-col justify-center"
                             >
                                 <InputOTP
                                     id="otp"
@@ -276,7 +276,7 @@ watch(
                             </div>
 
                             <div
-                                class="align-items-center space-x-5 flex w-full"
+                                class="align-items-center space-x-1.2 flex w-full"
                             >
                                 <Button
                                     type="button"

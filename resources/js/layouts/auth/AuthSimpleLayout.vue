@@ -24,12 +24,12 @@ defineProps<{
                             class="mb-0.2 h-2.2 w-2.2 align-items-center round-3 flex justify-center"
                         >
                             <AppLogoIcon
-                                class="size-9 dark:text-white fill-current text-[var(--foreground)]"
+                                class="size-2.2 dark:text-white fill-current text-[var(--foreground)]"
                             />
                         </div>
                         <span class="sr-only">{{ title }}</span>
                     </Link>
-                    <div class="space-y-2 text-center">
+                    <div class="space-y-0.5 text-center">
                         <h1 class="font-1.2 font-medium">{{ title }}</h1>
                         <p class="font-0.8 app-fg-muted text-center">
                             {{ description }}

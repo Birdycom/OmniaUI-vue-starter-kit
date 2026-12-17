@@ -39,7 +39,7 @@ const handleDelete = () => {
             >
                 <Icon icon="mdi:key-outline" class="h-1.2 w-1.2 app-fg-muted" />
             </div>
-            <div class="space-y-1">
+            <div class="space-y-0.2">
                 <div class="align-items-center gap-0.6 flex">
                     <p class="font-medium letterspacing-1">
                         {{ passkey.name }}

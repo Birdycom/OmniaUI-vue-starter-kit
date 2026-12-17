@@ -17,7 +17,7 @@ const uniqueErrors = computed(() => Array.from(new Set(props.errors)));
 
 <template>
     <Alert variant="destructive">
-        <Icon icon="mdi:alert-circle-outline" class="size-4" />
+        <Icon icon="mdi:alert-circle-outline" class="size-1" />
         <AlertTitle>{{ title }}</AlertTitle>
         <AlertDescription>
             <ul class="font-0.8 list-inside list-disc">

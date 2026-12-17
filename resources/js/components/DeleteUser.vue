@@ -47,10 +47,10 @@ const passwordInput = useTemplateRef('passwordInput');
                         :options="{
                             preserveScroll: true,
                         }"
-                        class="space-y-6"
+                        class="space-y-1.5"
                         v-slot="{ errors, processing, reset, clearErrors }"
                     >
-                        <DialogHeader class="space-y-3">
+                        <DialogHeader class="space-y-0.7">
                             <DialogTitle
                                 >Are you sure you want to delete your
                                 account?</DialogTitle

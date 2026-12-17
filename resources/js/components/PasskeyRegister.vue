@@ -71,7 +71,7 @@ const handleCancel = () => {
     <form
         v-else
         @submit="handleSubmit"
-        class="space-y-4 rounded-lg app-surface-muted p-1 border"
+        class="space-y-1 rounded-lg app-surface-muted p-1 border"
     >
         <div class="gap-0.5 grid">
             <Label for="passkey-name">Passkey name</Label>

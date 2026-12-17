@@ -42,7 +42,7 @@ onMounted(async () => {
     <Card class="w-full">
         <CardHeader>
             <CardTitle class="gap-0.7 flex">
-                <Icon icon="mdi:lock-outline" class="size-4" />2FA recovery
+                <Icon icon="mdi:lock-outline" class="size-1" />2FA recovery
                 codes
             </CardTitle>
             <CardDescription>
@@ -61,7 +61,7 @@ onMounted(async () => {
                                 ? 'mdi:eye-off-outline'
                                 : 'mdi:eye-outline'
                         "
-                        class="size-4"
+                        class="size-1"
                     />
                     {{ isRecoveryCodesVisible ? 'Hide' : 'View' }} recovery
                     codes
@@ -96,12 +96,12 @@ onMounted(async () => {
                 <div v-if="errors?.length" class="mt-1.5">
                     <AlertError :errors="errors" />
                 </div>
-                <div v-else class="mt-0.7 space-y-3">
+                <div v-else class="mt-0.7 space-y-0.7">
                     <div
                         ref="recoveryCodeSectionRef"
                         class="gap-0.2 rounded-lg app-surface-muted p-1 app-mono font-0.8 grid"
                     >
-                        <div v-if="!recoveryCodesList.length" class="space-y-2">
+                        <div v-if="!recoveryCodesList.length" class="space-y-0.5">
                             <div
                                 v-for="n in 8"
                                 :key="n"
