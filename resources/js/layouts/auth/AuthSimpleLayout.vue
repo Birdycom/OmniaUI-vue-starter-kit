@@ -11,7 +11,7 @@ defineProps<{
 
 <template>
     <div
-        class="align-items-center gap-1.5 p-1.5 md:p-10 flex min-h-svh flex-col justify-center"
+        class="align-items-center gap-1.5 p-1.5 md:p-2.5 flex min-h-svh flex-col justify-center"
     >
         <div class="max-w-sm w-full">
             <div class="gap-2 flex flex-col">
